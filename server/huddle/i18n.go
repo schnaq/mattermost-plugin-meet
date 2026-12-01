@@ -9,14 +9,14 @@ import (
 
 var texts = map[string]map[string]string{
 	"en": {
-		"card_message": ":headphones: Huddle started — join with the button below.",
+		"card_message": "🎧 Huddle started — join with the button below.",
 		"card_title":   "Huddle",
 		"join":         "Join",
 		"huddle_ended": "This huddle has ended.",
-		"summary":      ":headphones: Huddle ended after %s.",
-		"recording":    ":movie_camera: Recording: %s",
-		"transcript":   ":page_facing_up: Transcript: %s",
-		"smart_notes":  ":memo: Meeting notes: %s",
+		"summary":      "🎧 Huddle ended after %s.",
+		"recording":    "🎥 Recording: %s",
+		"transcript":   "📄 Transcript: %s",
+		"smart_notes":  "📝 Meeting notes: %s",
 		"invite":       "@%s invites you to the huddle in **%s**",
 		"invite_dm":    "@%s invites you to a huddle",
 		"missed_from":  "Missed huddle call from %s",
@@ -32,7 +32,7 @@ var texts = map[string]map[string]string{
 		"err_unavailable":  "Google Meet is unavailable or not configured. Please try again later.",
 		"err_internal":     "Something went wrong.",
 
-		"cmd_started":      ":headphones: A huddle is running. Join with the button below.",
+		"cmd_started":      "🎧 A huddle is running. Join with the button below.",
 		"cmd_ended":        "Huddle ended.",
 		"cmd_none":         "There is no huddle in this channel.",
 		"cmd_unknown_user": "Unknown user @%s.",
@@ -40,14 +40,14 @@ var texts = map[string]map[string]string{
 		"cmd_usage":        "Usage: /meet, /meet @user [@user ...], /meet end",
 	},
 	"de": {
-		"card_message": ":headphones: Huddle gestartet – über den Button beitreten.",
+		"card_message": "🎧 Huddle gestartet – über den Button beitreten.",
 		"card_title":   "Huddle",
 		"join":         "Beitreten",
 		"huddle_ended": "Dieses Huddle ist beendet.",
-		"summary":      ":headphones: Huddle beendet nach %s.",
-		"recording":    ":movie_camera: Aufzeichnung: %s",
-		"transcript":   ":page_facing_up: Transkript: %s", //nolint:misspell // German
-		"smart_notes":  ":memo: Notizen: %s",
+		"summary":      "🎧 Huddle beendet nach %s.",
+		"recording":    "🎥 Aufzeichnung: %s",
+		"transcript":   "📄 Transkript: %s", //nolint:misspell // German
+		"smart_notes":  "📝 Notizen: %s",
 		"invite":       "@%s lädt dich ins Huddle in **%s** ein",
 		"invite_dm":    "@%s lädt dich zu einem Huddle ein",
 		"missed_from":  "Verpasster Huddle-Anruf von %s",
@@ -63,7 +63,7 @@ var texts = map[string]map[string]string{
 		"err_unavailable":  "Google Meet ist nicht erreichbar oder nicht konfiguriert. Bitte später erneut versuchen.",
 		"err_internal":     "Etwas ist schiefgelaufen.",
 
-		"cmd_started":      ":headphones: Ein Huddle läuft. Über den Button beitreten.",
+		"cmd_started":      "🎧 Ein Huddle läuft. Über den Button beitreten.",
 		"cmd_ended":        "Huddle beendet.",
 		"cmd_none":         "In diesem Channel läuft kein Huddle.",
 		"cmd_unknown_user": "Unbekannter User @%s.",
